@@ -1,0 +1,21 @@
+export type Artwork = {
+  id: number;
+  title: string;
+  place_of_origin: string | null;
+  artist_display: string | null;
+  inscriptions: string | null;
+  date_start: number | null;
+  date_end: number | null;
+};
+
+export type ApiPage<T> = {
+  data: T[];
+  pagination: {
+    total: number;
+    current_page: number;
+    total_pages: number;
+    limit: number;
+    next_url?: string | null;
+    prev_url?: string | null;
+  };
+};
